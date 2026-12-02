@@ -1,0 +1,11 @@
+{
+  "chainId": 1,
+  "marketId": "0x86f37ab4c094c768b48eab7bce8d478daf52a5c1f5be4e3abd0bdd501f02c09e",
+  "collateralTokenAddress": "0xc1ea9419dd1dab4dd54aa13b13a766e4de22ebc3",
+  "loanTokenAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "oracleAddress": "0xccfce4bc744584e8745f97927fb5f347876a7cdc",
+  "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+  "lltvPercent": "915000000000000000",
+  "liquidationPenalty": "1026167265264238070",
+  "enabled": true
+}
