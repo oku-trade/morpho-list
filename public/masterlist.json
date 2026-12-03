@@ -6238,6 +6238,17 @@
         },
         {
           "chainId": 1672,
+          "marketId": "0xecc122ccccc039158373c2ad97366524c4dde05e4547de34b00f322983010d34",
+          "collateralTokenAddress": "0x6b0a44c64190279f7034b77c13a566e914fe5ec4",
+          "loanTokenAddress": "0xc879c018db60520f4355c26ed1a6d572cdac1815",
+          "oracleAddress": "0x31b6d40edef39d09d88d012382af125ecfcf4d46",
+          "irmAddress": "0xd5e02889c13230458506cc842347c4e62f8cdf3a",
+          "lltvPercent": "385000000000000000",
+          "liquidationPenalty": "1150000000000000000",
+          "enabled": true
+        },
+        {
+          "chainId": 1672,
           "marketId": "0xf203d06ff4b5339e76d576b369c6799168d76112d489651b8347a501cc7795c5",
           "collateralTokenAddress": "0x4b01436d82dff601281f7ebdf44e73a47d77ee3d",
           "loanTokenAddress": "0xc879c018db60520f4355c26ed1a6d572cdac1815",
