@@ -6079,6 +6079,16 @@
           "curatorAddress": "0x902d1C04C3Fc51515Ad1c187d02a884f348b24F2",
           "enabled": true,
           "version": 2
+        },
+        {
+          "chainId": 1672,
+          "name": "Faroo WPROS Lending for stPROS",
+          "tokenAddress": "0x52C48d4213107b20bC583832b0d951FB9CA8F0B0",
+          "performanceFeePercentage": "100000000000000000",
+          "vaultAddress": "0xD9A4D0B8FEEd5cc9CEb4Ea7E95b0f818059E6EF4",
+          "curatorAddress": "0x42ef7c5519F52Ff96352bEeC92116AAfc54D3192",
+          "enabled": true,
+          "version": 2
         }
       ],
       "markets": [
@@ -6135,6 +6145,17 @@
           "irmAddress": "0xd5e02889c13230458506cc842347c4e62f8cdf3a",
           "lltvPercent": "385000000000000000",
           "liquidationPenalty": "1150000000000000000",
+          "enabled": true
+        },
+        {
+          "chainId": 1672,
+          "marketId": "0x87345f14f6635386d2cd80b1c9929b8a2e603d752184d6e75bd3fe83db01c7c0",
+          "collateralTokenAddress": "0x6b0a44c64190279f7034b77c13a566e914fe5ec4",
+          "loanTokenAddress": "0x52c48d4213107b20bc583832b0d951fb9ca8f0b0",
+          "oracleAddress": "0xa9181bf24796a74f5823ca291f4ae335bed7951f",
+          "irmAddress": "0xd5e02889c13230458506cc842347c4e62f8cdf3a",
+          "lltvPercent": "945000000000000000",
+          "liquidationPenalty": "1016776817488561260",
           "enabled": true
         },
         {
