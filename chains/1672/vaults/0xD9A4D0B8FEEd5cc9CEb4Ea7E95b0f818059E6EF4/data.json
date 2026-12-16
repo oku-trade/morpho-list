@@ -1,0 +1,10 @@
+{
+  "chainId": 1672,
+  "name": "Faroo WPROS Lending for stPROS",
+  "tokenAddress": "0x52C48d4213107b20bC583832b0d951FB9CA8F0B0",
+  "performanceFeePercentage": "100000000000000000",
+  "vaultAddress": "0xD9A4D0B8FEEd5cc9CEb4Ea7E95b0f818059E6EF4",
+  "curatorAddress": "0x42ef7c5519F52Ff96352bEeC92116AAfc54D3192",
+  "enabled": true,
+  "version": 2
+}
