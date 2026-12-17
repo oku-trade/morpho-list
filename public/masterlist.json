@@ -1416,7 +1416,7 @@
         },
         {
           "chainId": 1,
-          "name": "Steakhouse Prime Instant",
+          "name": "Steakhouse Prime USDT",
           "tokenAddress": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
           "performanceFeePercentage": "0",
           "vaultAddress": "0xbeef003C68896c7D2c3c60d363e8d71a49Ab2bf9",
@@ -1436,7 +1436,7 @@
         },
         {
           "chainId": 1,
-          "name": "Steakhouse Prime Instant",
+          "name": "Steakhouse Prime ETH",
           "tokenAddress": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
           "performanceFeePercentage": "0",
           "vaultAddress": "0xbeef0046fcab1dE47E41fB75BB3dC4Dfc94108E3",
@@ -1466,7 +1466,7 @@
         },
         {
           "chainId": 1,
-          "name": "Steakhouse Prime Instant",
+          "name": "Steakhouse Prime USDC",
           "tokenAddress": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
           "performanceFeePercentage": "0",
           "vaultAddress": "0xbeef088055857739C12CD3765F20b7679Def0f51",
@@ -1476,7 +1476,7 @@
         },
         {
           "chainId": 1,
-          "name": "Steakhouse Prime Instant",
+          "name": "Steakhouse Prime EURCV",
           "tokenAddress": "0x5F7827FDeb7c20b443265Fc2F40845B715385Ff2",
           "performanceFeePercentage": "0",
           "vaultAddress": "0xbeef0C075Da5D01112AE5cF34d257074fB5DDB2f",
